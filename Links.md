@@ -34,3 +34,4 @@
 - [JCStress](http://openjdk.java.net/projects/code-tools/jcstress/)
 - [Quasar](http://www.paralleluniverse.co/quasar/)
 - [ConcurrencyKit](http://concurrencykit.org/)
+- [Thread weaver](https://github.com/google/thread-weaver)
