@@ -1,4 +1,4 @@
-# Blogs
+# Blogs & articles
 - [Gil Tene's blog](http://stuff-gil-says.blogspot.com/)
 - [Rudiger Moller's blog](http://java-is-the-new-c.blogspot.com/)
 - [Parallel Universe blog](http://blog.paralleluniverse.co/)
@@ -19,6 +19,8 @@
 - [jClarity blog](http://www.jclarity.com/)
 - [Cliff Click's blog](http://www.cliffc.org/blog/)
 - [Roedy Green's Java glossary](http://mindprod.com/jgloss/jgloss.html)
+- [Is Parallel Programming Hard, And, If So, What Can You Do About It?](https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html)
+- [What Every Programmer Should Know About Memory](http://www.akkadia.org/drepper/cpumemory.pdf)
 
 # Libraries
 - [JCTools](https://github.com/JCTools/JCTools)
@@ -28,3 +30,7 @@
 - [Kontraktor](https://github.com/RuedigerMoeller/kontraktor)
 - [Aeron](https://github.com/real-logic/aeron)
 - [OpenHFT](http://openhft.net/)
+- [Akka](http://akka.io/)
+- [JCStress](http://openjdk.java.net/projects/code-tools/jcstress/)
+- [Quasar](http://www.paralleluniverse.co/quasar/)
+- [ConcurrencyKit](http://concurrencykit.org/)
