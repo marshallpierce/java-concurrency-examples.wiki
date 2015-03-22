@@ -16,5 +16,5 @@
 - [Webtide blog](https://webtide.com/blogs/)
 - [Java Performance Tuning Guide blog](http://java-performance.info/)
 - [jClarity blog](http://www.jclarity.com/)
-- [Cliff Click's blog](http://www.cliffc.org/blog/]()
+- [Cliff Click's blog](http://www.cliffc.org/blog/)
 - [Roedy Green's Java glossary](http://mindprod.com/jgloss/jgloss.html)
