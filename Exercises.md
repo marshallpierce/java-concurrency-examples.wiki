@@ -24,7 +24,7 @@ Starting with a URL (or set of URLs), download the page and look for things of t
 ```
 <a href="http://foo.com">asdf</a>
 ```
-You can use regexes, or for extra awesome try using something like NekoHTML to walk the parse tree.
+You can use [jsoup](http://jsoup.org/) or [jericho](http://jericho.htmlparser.net/docs/index.html) to walk the parse tree.
 
 Extract any URLs you find (like http://foo.com in this case), visit them, etc. You can use the stuff built into the JDK for HTTP downloading or use a library like http components from Apache. 
 
