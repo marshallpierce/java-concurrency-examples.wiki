@@ -35,3 +35,4 @@
 - [Quasar](http://www.paralleluniverse.co/quasar/)
 - [ConcurrencyKit](http://concurrencykit.org/)
 - [Thread weaver](https://github.com/google/thread-weaver)
+- [JArmus](https://bitbucket.org/cogumbreiro/jarmus/)
