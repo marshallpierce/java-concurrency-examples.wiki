@@ -1,4 +1,4 @@
-# Blogs & articles
+# Blogs
 - [Gil Tene's blog](http://stuff-gil-says.blogspot.com/)
 - [Rudiger Moller's blog](http://java-is-the-new-c.blogspot.com/)
 - [Parallel Universe blog](http://blog.paralleluniverse.co/)
@@ -18,9 +18,18 @@
 - [Java Performance Tuning Guide blog](http://java-performance.info/)
 - [jClarity blog](http://www.jclarity.com/)
 - [Cliff Click's blog](http://www.cliffc.org/blog/)
-- [Roedy Green's Java glossary](http://mindprod.com/jgloss/jgloss.html)
+
+
+# Books, etc.
+- [Java Concurrency In Practice](http://www.amazon.com/gp/product/0321349601/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0321349601&linkCode=as2&tag=mpierceorg-20&linkId=QN7BGCHTENPWJXLF)
+- [Java Performance: The Definitive Guide](http://www.amazon.com/gp/product/1449358454/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1449358454&linkCode=as2&tag=mpierceorg-20&linkId=ZTWXLHUEXECLBRKO)
+- [Java Performance](http://www.amazon.com/gp/product/0137142528/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0137142528&linkCode=as2&tag=mpierceorg-20&linkId=JKGJGXQA4CAH4HJ3)
+- [The Art of Multiprocessor Programming](http://www.amazon.com/gp/product/0123973376/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0123973376&linkCode=as2&tag=mpierceorg-20&linkId=BPEDKAF77BN5HJS6)
 - [Is Parallel Programming Hard, And, If So, What Can You Do About It?](https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html)
 - [What Every Programmer Should Know About Memory](http://www.akkadia.org/drepper/cpumemory.pdf)
+- [Concurrent Programming in Java™: Design Principles and Pattern, 2nd Edition](http://www.amazon.com/gp/product/0201310090/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0201310090&linkCode=as2&tag=mpierceorg-20&linkId=MNAUKAKQTKTGU7II)
+- [Roedy Green's Java glossary](http://mindprod.com/jgloss/jgloss.html)
+
 
 # Libraries
 - [JCTools](https://github.com/JCTools/JCTools)
