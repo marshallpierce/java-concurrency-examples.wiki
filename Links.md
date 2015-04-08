@@ -45,3 +45,4 @@
 - [ConcurrencyKit](http://concurrencykit.org/)
 - [Thread weaver](https://github.com/google/thread-weaver)
 - [JArmus](https://bitbucket.org/cogumbreiro/jarmus/)
+- [GSCollections](https://github.com/goldmansachs/gs-collections)
