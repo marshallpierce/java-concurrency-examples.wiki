@@ -19,6 +19,8 @@
 - [jClarity blog](http://www.jclarity.com/)
 - [Cliff Click's blog](http://www.cliffc.org/blog/)
 
+# Mailing lists
+- [Mechanical Sympathy](https://groups.google.com/forum/#!forum/mechanical-sympathy)
 
 # Books, etc.
 - [Java Concurrency In Practice](http://www.amazon.com/gp/product/0321349601/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0321349601&linkCode=as2&tag=mpierceorg-20&linkId=QN7BGCHTENPWJXLF)
